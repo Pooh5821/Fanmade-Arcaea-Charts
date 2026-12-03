@@ -1,14 +1,14 @@
-# ずんずんサファリ - ずんずんサファリ
+# Last Salvation - Essbee
 
-Description: Just a funky chart with funky music
+Description: Rejected ACC#8 submission. This version has slight modification with decorative traces, which doesn't impact the gameplay.
 
 ## Chart
 
-Future 9+
+Future 10
 - Charter: Pooh5821
-- Alias: I'm not a furry, but...
-- Chart Constant: 9.8
-- Note Count: 1009
+- Alias: [XX] Final Judgement
+- Chart Constant: 10.6
+- Note Count: 1540
 
 ### Version
 
